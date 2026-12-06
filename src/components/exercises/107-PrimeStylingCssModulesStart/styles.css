@@ -1,0 +1,9 @@
+.class1 {
+  background: linear-gradient(blue, pink);
+}
+.class2 {
+  background: linear-gradient(pink, blue);
+}
+.class3 {
+  display: none;
+}

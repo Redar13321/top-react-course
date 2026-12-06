@@ -1,4 +1,12 @@
 function PrimeFormingTagsArray() {
-  return <div>037. PrimeFormingTagsArray</div>;
+  const items = ['Первый', 'Второй', 'Третий'];
+
+  return (
+    <ul>
+      {items.map((item, index) => (
+        <li key={index}>{item}</li>
+      ))}
+    </ul>
+  );
 }
 export default PrimeFormingTagsArray;

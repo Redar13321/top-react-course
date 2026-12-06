@@ -1,4 +1,6 @@
+import id from '../id';
+
 function PrimeIdFunction() {
-  return <div>048. PrimeIdFunction</div>;
+  return <div id={id()}>048. PrimeIdFunction</div>;
 }
 export default PrimeIdFunction;

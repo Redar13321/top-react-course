@@ -1,4 +1,11 @@
 function PrimeFunctionsIntro() {
-  return <div>031. PrimeFunctionsIntro</div>;
+  const greet = (name: string) => `Привет, ${name}!`;
+
+  return (
+    <div>
+      <p>{greet('Мир')}</p>
+      <p>{greet('React')}</p>
+    </div>
+  );
 }
 export default PrimeFunctionsIntro;

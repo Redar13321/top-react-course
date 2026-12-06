@@ -1,4 +1,11 @@
+import styled from 'styled-components';
+
+const Box = styled.div`
+  padding: 20px;
+  background: lightblue;
+`;
+
 function PrimeStylingStyledComponents() {
-  return <div>103. PrimeStylingStyledComponents</div>;
+  return <Box>Styled Component</Box>;
 }
 export default PrimeStylingStyledComponents;

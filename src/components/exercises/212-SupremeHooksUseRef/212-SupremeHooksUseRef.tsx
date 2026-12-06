@@ -1,4 +1,17 @@
+import { useRef } from 'react';
+
 function SupremeHooksUseRef() {
-  return <div>212. SupremeHooksUseRef</div>;
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  const focusInput = () => {
+    inputRef.current?.focus();
+  };
+
+  return (
+    <div>
+      <input ref={inputRef} />
+      <button onClick={focusInput}>Фокус</button>
+    </div>
+  );
 }
 export default SupremeHooksUseRef;

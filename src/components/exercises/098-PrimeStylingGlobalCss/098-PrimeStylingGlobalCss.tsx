@@ -1,4 +1,6 @@
+import './styles.css';
+
 function PrimeStylingGlobalCss() {
-  return <div>098. PrimeStylingGlobalCss</div>;
+  return <div className="global-box">Глобальный стиль</div>;
 }
 export default PrimeStylingGlobalCss;

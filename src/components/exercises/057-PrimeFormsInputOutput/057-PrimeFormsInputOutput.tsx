@@ -1,4 +1,17 @@
+import { useState } from 'react';
+
 function PrimeFormsInputOutput() {
-  return <div>057. PrimeFormsInputOutput</div>;
+  const [name, setName] = useState('');
+
+  return (
+    <div>
+      <input
+        placeholder="Введите имя"
+        value={name}
+        onChange={(e) => setName(e.target.value)}
+      />
+      <p>Привет, {name || 'гость'}!</p>
+    </div>
+  );
 }
 export default PrimeFormsInputOutput;

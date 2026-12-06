@@ -1,4 +1,6 @@
+import styles from './styles.tsx';
+
 function PrimeStylingCommonFileToStyle() {
-  return <div>100. PrimeStylingCommonFileToStyle</div>;
+  return <div style={styles.class1}>Стиль из общего файла</div>;
 }
 export default PrimeStylingCommonFileToStyle;

@@ -1,4 +1,13 @@
+import { useState } from 'react';
+
 function PrimeConceptsTruthOneSource() {
-  return <div>096. PrimeConceptsTruthOneSource</div>;
+  const [data] = useState({ name: 'Единый источник', version: 1 });
+
+  return (
+    <div>
+      <p>{data.name}</p>
+      <p>Версия: {data.version}</p>
+    </div>
+  );
 }
 export default PrimeConceptsTruthOneSource;

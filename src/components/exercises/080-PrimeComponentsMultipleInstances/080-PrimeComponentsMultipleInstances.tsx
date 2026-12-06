@@ -1,4 +1,12 @@
+import { Child } from '../079-PrimeComponentsUsing/079-PrimeComponentsUsing';
+
 function PrimeComponentsMultipleInstances() {
-  return <div>080. PrimeComponentsMultipleInstances</div>;
+  return (
+    <div>
+      <Child />
+      <Child />
+      <Child />
+    </div>
+  );
 }
 export default PrimeComponentsMultipleInstances;

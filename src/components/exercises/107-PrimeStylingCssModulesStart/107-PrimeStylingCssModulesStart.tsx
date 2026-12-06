@@ -1,4 +1,6 @@
+import './styles.css';
+
 function PrimeStylingCssModulesStart() {
-  return <div>107. PrimeStylingCssModulesStart</div>;
+  return <div className="class1">CSS Module</div>;
 }
 export default PrimeStylingCssModulesStart;

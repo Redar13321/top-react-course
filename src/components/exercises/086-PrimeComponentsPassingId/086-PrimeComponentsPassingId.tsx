@@ -1,4 +1,8 @@
+function UserCard({ id }: { id: number }) {
+  return <p>ID пользователя: {id}</p>;
+}
+
 function PrimeComponentsPassingId() {
-  return <div>086. PrimeComponentsPassingId</div>;
+  return <UserCard id={42} />;
 }
 export default PrimeComponentsPassingId;

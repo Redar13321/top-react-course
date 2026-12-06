@@ -1,4 +1,14 @@
+function Child({ text }: { text: string }) {
+  return <li>{text}</li>;
+}
+
 function PrimeComponentsChildArray() {
-  return <div>083. PrimeComponentsChildArray</div>;
+  return (
+    <ul>
+      {['Один', 'Два', 'Три'].map((item, i) => (
+        <Child key={i} text={item} />
+      ))}
+    </ul>
+  );
 }
 export default PrimeComponentsChildArray;
